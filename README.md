@@ -46,3 +46,4 @@ docker run -p 3000:3000 agent-ops-backend
 - **Fastify over Express**: Chosen for its superior performance and built-in support for JSON schema validation.
 - **Zod integration**: Ensures that the data entering the system is always valid, reducing runtime errors.
 - **Multi-stage Dockerfile**: Separates build dependencies from the production image, ensuring a smaller attack surface and faster deployments.
+# agent-ops-backend
